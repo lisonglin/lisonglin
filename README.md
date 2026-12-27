@@ -8,7 +8,7 @@
 
 一家画材店更换商城系统，仓库还在发货。哪些旧订单能写入新店？账对上以后，怎么确认没配错商品？如果要求撤回，怎样保护迁移后发生的交易？
 
-[直接打开工作台](https://lisonglin.github.io/trade-reconcile-lab/)　·　[查看开源项目](https://github.com/lisonglin/trade-reconcile-lab)　·　[架构设计](https://github.com/lisonglin/trade-reconcile-lab/blob/main/docs/architecture.md)
+[交易迁移工作台](https://lisonglin.github.io/experience/trade/)　·　[途集车生活商城](https://lisonglin.github.io/experience/mall/#blueprint)　·　[体验点检](https://lisonglin.github.io/#experiences)
 
 | 环节 | 你可以亲手完成的操作 |
 |---|---|
@@ -17,7 +17,7 @@
 | 验收 | 制造金额相同的商品错配，查看逐条差异 |
 | 交付 | 演练回退，保留后续变更，下载核对报告 |
 
-这是我发起并确定产品范围的个人开源项目。借助 AI 完成产品细化、界面、代码、测试与发布。所有操作在浏览器里模拟，无需安装。商城建设方案展示更大的系统设计范围，实际可体验的是迁移工作台。
+这是我发起并确定产品范围的个人作品。借助 AI 完成产品细化、界面、代码、测试与发布。所有操作在浏览器里模拟，无需安装。车生活商城可独立体验混合下单、发货、到店核销和售后退款。
 
 ## 业务系统经验
 
